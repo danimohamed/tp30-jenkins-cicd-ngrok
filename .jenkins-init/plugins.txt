@@ -1,0 +1,6 @@
+﻿workflow-aggregator
+git
+github
+github-api
+docker-workflow
+pipeline-stage-view

@@ -1,0 +1,25 @@
+﻿name: tp30jenkins
+
+services:
+  jenkins:
+    build:
+      context: ./.jenkins-init
+    image: tp30/jenkins:1.0.0
+    container_name: tp30-jenkins
+    restart: unless-stopped
+    user: root
+    ports:
+      - "8180:8080"
+      - "50001:50000"
+    environment:
+      - JENKINS_ADMIN_USER=${JENKINS_ADMIN_USER:-mohameddani}
+      - JENKINS_ADMIN_PASSWORD=${JENKINS_ADMIN_PASSWORD:-jenkinsTP30}
+      - JAVA_OPTS=-Djenkins.install.runSetupWizard=false
+    volumes:
+      - jenkins_home:/var/jenkins_home
+      - /var/run/docker.sock:/var/run/docker.sock
+      - ./..:/workspace
+
+volumes:
+  jenkins_home:
+    name: tp30_jenkins_data

@@ -1,0 +1,21 @@
+
+  .   ____          _            __ _ _
+ /\\ / ___'_ __ _ _(_)_ __  __ _ \ \ \ \
+( ( )\___ | '_ | '_| | '_ \/ _` | \ \ \ \
+ \\/  ___)| |_)| | | | | || (_| |  ) ) ) )
+  '  |____| .__|_| |_|_| |_\__, | / / / /
+ =========|_|==============|___/=/_/_/_/
+ :: Spring Boot ::                (v3.2.1)
+
+2026-12-19T09:44:15.522+01:00  INFO 15148 --- [           main] c.e.P.of.sale.PointOfSaleApplication     : Starting PointOfSaleApplication using Java 21.0.7 with PID 15148 (D:\Projects\emsi\S9\JEE-microservice\mlia-mission\labs\tp30-jenkins-cicd-ngrok\POV-JAVA\target\Point-of-sale-0.0.1-SNAPSHOT.jar started by moham in D:\Projects\emsi\S9\JEE-microservice\mlia-mission\labs\tp30-jenkins-cicd-ngrok\POV-JAVA)
+2026-12-19T09:44:15.524+01:00  INFO 15148 --- [           main] c.e.P.of.sale.PointOfSaleApplication     : No active profile set, falling back to 1 default profile: "default"
+2026-12-19T09:44:17.056+01:00  INFO 15148 --- [           main] o.s.b.w.embedded.tomcat.TomcatWebServer  : Tomcat initialized with port 8282 (http)
+2026-12-19T09:44:17.073+01:00  INFO 15148 --- [           main] o.apache.catalina.core.StandardService   : Starting service [Tomcat]
+2026-12-19T09:44:17.073+01:00  INFO 15148 --- [           main] o.apache.catalina.core.StandardEngine    : Starting Servlet engine: [Apache Tomcat/10.1.17]
+2026-12-19T09:44:17.119+01:00  INFO 15148 --- [           main] o.a.c.c.C.[Tomcat].[localhost].[/]       : Initializing Spring embedded WebApplicationContext
+2026-12-19T09:44:17.120+01:00  INFO 15148 --- [           main] w.s.c.ServletWebServerApplicationContext : Root WebApplicationContext: initialization completed in 1483 ms
+2026-12-19T09:44:17.713+01:00  INFO 15148 --- [           main] o.s.b.w.embedded.tomcat.TomcatWebServer  : Tomcat started on port 8282 (http) with context path ''
+2026-12-19T09:44:17.770+01:00  INFO 15148 --- [           main] c.e.P.of.sale.PointOfSaleApplication     : Started PointOfSaleApplication in 2.727 seconds (process running for 3.357)
+2026-12-19T09:44:50.384+01:00  INFO 15148 --- [nio-8282-exec-3] o.a.c.c.C.[Tomcat].[localhost].[/]       : Initializing Spring DispatcherServlet 'dispatcherServlet'
+2026-12-19T09:44:50.400+01:00  INFO 15148 --- [nio-8282-exec-3] o.s.web.servlet.DispatcherServlet        : Initializing Servlet 'dispatcherServlet'
+2026-12-19T09:44:50.403+01:00  INFO 15148 --- [nio-8282-exec-3] o.s.web.servlet.DispatcherServlet        : Completed initialization in 2 ms
